@@ -7,6 +7,10 @@
 **Due to lack of free time to develop this library, I am stopping work on this library.<br>
 > It will not be developed in the near future.**
 
+> [!NOTE]
+> An independently maintained continuation is available: [`@jdominguezg89/react-doc-viewer`](https://github.com/jdominguezg89/react-doc-viewer).
+> It requires **React 19** and is **ESM-only**. See the [migration guide](https://github.com/jdominguezg89/react-doc-viewer/blob/main/MIGRATION.md) for the breaking changes and upgrade steps.
+
 # @cyntler/react-doc-viewer
 
 File viewer for **React v17+**.
